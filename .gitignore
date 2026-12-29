@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.tmp
+assets/
+/tests/
+*.onnx
+
+
+# Local Prism history and instructions
+.prism/
+paper/warm-folio-e3f3/AGENTS.md
+
+# Generated LaTeX SyncTeX files
+*.synctex.gz
+
+# Downloaded reference papers are cited in references.bib
+paper/warm-folio-e3f3/attachments/*.pdf
+paper/warm-folio-e3f3/attachments/*.zip
+
+# Private research paper and model checkpoints
+/paper/
+/weights/*
+!/weights/config.json
+/main.pdf

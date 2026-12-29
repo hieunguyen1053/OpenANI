@@ -1,0 +1,92 @@
+{
+  "model_type": "openani",
+  "architectures": [
+    "OpenANIModel"
+  ],
+  "hidden_size": 256,
+  "intermediate_size": 682,
+  "num_attention_heads": 4,
+  "hidden_act": "silu",
+  "rms_norm_eps": 1e-06,
+  "initializer_range": 0.02,
+  "time_embedding_dim": 64,
+  "num_face_denoiser_layers": 5,
+  "num_body_denoiser_layers": 8,
+  "num_body_encoder_layers": 8,
+  "num_body_decoder_layers": 8,
+  "num_inbetween_layers": 6,
+  "inbetween_block_counts": [
+    2,
+    5
+  ],
+  "face_feature_dim": 52,
+  "num_joints": 61,
+  "joint_rotation_dim": 6,
+  "joint_velocity_dim": 3,
+  "root_feature_dim": 9,
+  "output_rotation_dim": 4,
+  "root_position_dim": 3,
+  "body_latent_dim": 32,
+  "num_body_regions": 8,
+  "num_global_tokens": 1,
+  "num_prefix_tokens": 8,
+  "num_face_styles": 97,
+  "num_body_styles": 83,
+  "num_face_style_tokens": 2,
+  "num_body_style_tokens": 4,
+  "fps": 30,
+  "num_history_frames": 4,
+  "num_output_frames": 12,
+  "audio_config": {
+    "num_audio_channels": 1,
+    "num_mel_bins": 80,
+    "audio_window_size": 18250,
+    "window_length": 500,
+    "hop_length": 250,
+    "conv_dim": [
+      64,
+      128,
+      256
+    ],
+    "conv_kernel": [
+      7,
+      4,
+      4
+    ],
+    "conv_stride": [
+      1,
+      2,
+      2
+    ],
+    "num_residual_blocks": [
+      2,
+      2,
+      3
+    ],
+    "residual_kernel_size": [
+      7,
+      7,
+      15
+    ],
+    "squeeze_dim": [
+      32,
+      64,
+      64
+    ],
+    "codebook_size": 1024,
+    "codebook_dim": 256,
+    "num_codebooks": 3
+  },
+  "generation_config": {
+    "num_inference_steps": 4,
+    "t_start": 0.001,
+    "t_end": 1.0,
+    "solver": "euler",
+    "face_style_id": 23,
+    "body_style_id": 17,
+    "cmd_strength": [
+      0.0,
+      0.0
+    ]
+  }
+}

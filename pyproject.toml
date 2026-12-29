@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "openani"
+version = "0.1.0"
+description = "PyTorch reconstruction of audio-conditioned face and body motion models"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+  "safetensors[torch]>=0.4.5,<1",
+  "torch>=2.6,<3",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/openani"]
+
